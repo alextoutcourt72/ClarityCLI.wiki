@@ -21,3 +21,7 @@ Dans la barre de recherche tout en haut tapez "cmd" puis Entrée.
 Ensuite dans votre terminal de commande tapez `git clone` suivi du lien de Clarity.
 
 ![Capture d’écran 2024-08-29 161632](https://github.com/user-attachments/assets/66f689f7-3a88-44a7-8e55-5aacabf66095)
+
+### étape 4 installation des dépendances
+Ouvrez le fichier `install.cmd`.
+Une fois celui-ci fermé ouvrez start.bat et admiré le résultat !
