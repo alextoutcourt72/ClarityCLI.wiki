@@ -19,5 +19,5 @@ Dans la barre de recherche tout en haut tapez "cmd" puis Entrée.
 ![Capture d’écran 2024-08-29 161523](https://github.com/user-attachments/assets/95538d74-41e7-44bb-bff6-4299189e7643)
 
 Ensuite dans votre terminal de commande tapez `git clone` suivi du lien de Clarity.
-![Capture d’écran 2024-08-29 161523](https://github.com/user-attachments/assets/75f93148-3a4b-4b37-9a5f-5c0e9079523f)
 
+![Capture d’écran 2024-08-29 161632](https://github.com/user-attachments/assets/66f689f7-3a88-44a7-8e55-5aacabf66095)
