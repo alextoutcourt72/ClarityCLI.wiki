@@ -10,4 +10,4 @@ Une fois python et git installé, il et temps d'installé Clarity sur votre ordi
 Cliquez sur l'icone verte avec écris "CODE".
 Vérifiez que vous êtes bien sur "HTTPS".
 Puis cliquez sur le petit logo copier ou sélectionné le lien et faite Ctrl + C copier.
-!(https://github.com/user-attachments/assets/07b3a410-72f4-4cf2-b5fd-2057563c905c)
+https://github.com/user-attachments/assets/07b3a410-72f4-4cf2-b5fd-2057563c905c
