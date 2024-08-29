@@ -1,0 +1,13 @@
+# Prérequis important !
+
+- Python 3.X
+- Git
+
+# Clonage du Repo GitHub
+Une fois python et git installé, il et temps d'installé Clarity sur votre ordinateur !
+
+## étape 1 : clonage du repo
+Cliquez sur l'icone verte avec écris "CODE".
+Vérifiez que vous êtes bien sur "HTTPS".
+Puis cliquez sur le petit logo copier ou sélectionné le lien et faite Ctrl + C copier.
+!(https://github.com/user-attachments/assets/07b3a410-72f4-4cf2-b5fd-2057563c905c)
