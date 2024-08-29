@@ -1,7 +1,7 @@
 # Prérequis important !
 
-- Python 3.X
-- Git
+- [Python 3.X](https://www.python.org/downloads/)
+- [Git](https://git-scm.com/downloads)
 
 # Clonage du Repo GitHub
 Une fois python et git installé, il et temps d'installé Clarity sur votre ordinateur !
